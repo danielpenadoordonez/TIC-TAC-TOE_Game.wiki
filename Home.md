@@ -1,3 +1,2 @@
-1. How to deploy and manage the game application
-2. Como instalar y mantener el juego
+[1. How to deploy and manage the game application](https://github.com/danielpenadoordonez/TIC-TAC-TOE_Game/wiki/How-to-deploy-and-manage-the-game-application)
  
